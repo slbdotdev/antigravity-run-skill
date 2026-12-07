@@ -41,8 +41,8 @@ a base name with `--effort`, or a suffixed identifier such as
 - A base name with no `--effort` takes the model's default level.
 - An effort a model lacks fails with an error listing the levels it offers;
   none of these accept `max`.
-- Orchestrator (`"Orchestrator (Neon)"`, `"Orchestrator (Carbon)"`, or
-  `gemini-pro-orchestrator`) plans with a large model and hands execution to
+- Orchestrator (`gemini-pro-orchestrator-neon`, `gemini-pro-orchestrator`
+  for Carbon, or `gemini-pro-orchestrator-argon`) plans with a large model and hands execution to
   a faster one inside each turn. `--effort` does not apply to it.
 - An unknown model exits `1` with the available list; print mode never falls
   back silently.
